@@ -1,0 +1,3 @@
+com\urlshortener\service\UserServiceTest.class
+com\urlshortener\service\UrlShortenerServiceTest.class
+com\urlshortener\repository\UrlRepositoryTest.class
